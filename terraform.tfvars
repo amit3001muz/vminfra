@@ -1,0 +1,6 @@
+resource_group_name = "rg-tf-demo"
+location            = "centralindia"
+vm_name             = "tfAzureVM"
+vm_size             = "Standard_B1s"
+admin_username      = "azureuser"
+admin_password      = "MySecurePassword123!"
